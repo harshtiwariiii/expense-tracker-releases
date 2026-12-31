@@ -1,3 +1,3 @@
 # Expense tracker: APK files
 
-Only the Android app files are here. Download [expense-tracker-0.7.1.apk](https://raw.githubusercontent.com/harshtiwariiii/expense-tracker-releases/main/expense-tracker-0.7.1.apk). The app reads `latest.json` to find new versions.
+Only the Android app files are here. Download [expense-tracker-0.8.0.apk](https://raw.githubusercontent.com/harshtiwariiii/expense-tracker-releases/main/expense-tracker-0.8.0.apk). The app reads `latest.json` to find new versions.
